@@ -1,0 +1,14 @@
+.btn-blue {
+  background: linear-gradient(135deg, #007bff, #0056d2);
+  color: white;
+  padding: 14px 32px;
+  border-radius: 40px;
+  font-weight: 600;
+  transition: 0.3s;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.btn-blue:hover {
+  transform: translateY(-3px);
+}

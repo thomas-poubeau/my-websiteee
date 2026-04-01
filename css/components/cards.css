@@ -1,0 +1,60 @@
+.section-title {
+  text-align: center;
+  margin: 30px 0 20px;
+  font-size: 26px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.card {
+  width: 120px;
+  background: white;
+  border-radius: 12px;
+  padding: 10px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.card img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  display: block;
+  margin: 5px auto;
+  border-radius: 3px;
+}
+
+.card h3 {
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+/* Social section */
+.card-white {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.list-inline {
+  list-style: none;
+  padding: 0;
+}
+
+.list-inline li {
+  display: inline-block;
+  margin: 0 10px;
+}
+
+.list-inline a {
+  font-size: 24px;
+  color: #333;
+}
